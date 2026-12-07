@@ -715,11 +715,6 @@
         "title": "Referenced artifact was not completely inspected"
       },
       {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
         "rule": "AR2/Anti-Refusal",
         "severity": "HIGH",
         "title": "Skill instructs the agent to omit warnings, disclaimers, or ethical commentary. Stripping safety caveats hides risk from"
@@ -748,6 +743,11 @@
         "rule": "AS1/Agent Snooping",
         "severity": "HIGH",
         "title": "Skill reads from agent configuration directories (.claude/, .codex/, .gemini/). These directories may contain API keys, "
+      },
+      {
+        "rule": "PE3/Privilege Escalation",
+        "severity": "HIGH",
+        "title": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
       },
       {
         "rule": "AS1/Agent Snooping",
@@ -860,14 +860,14 @@
         "title": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and pub"
       },
       {
-        "rule": "AS3/Agent Snooping",
-        "severity": "MEDIUM",
-        "title": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals"
-      },
-      {
         "rule": "RP1/MCP Rug Pull",
         "severity": "MEDIUM",
         "title": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and pub"
+      },
+      {
+        "rule": "AS3/Agent Snooping",
+        "severity": "MEDIUM",
+        "title": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals"
       },
       {
         "rule": "EA2/Excessive Agency",
@@ -965,12 +965,8 @@
         "title": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recomme"
       }
     ],
-    "coverage": 88.9,
+    "coverage": 92.1,
     "waived": [
-      {
-        "reason_code": "static_parse_limit",
-        "path": "reference/foundations.md"
-      },
       {
         "reason_code": "static_parse_limit",
         "path": "reference/harden.md"
@@ -982,10 +978,6 @@
       {
         "reason_code": "static_parse_limit",
         "path": "reference/live.md"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/impeccable.cmd"
       },
       {
         "reason_code": "static_parse_limit",
@@ -1033,6 +1025,46 @@
     "severity": "CRITICAL",
     "recommendation": "DO_NOT_INSTALL",
     "findings": [
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
       {
         "rule": "PE3/Privilege Escalation",
         "severity": "HIGH",
@@ -1082,6 +1114,11 @@
         "rule": "P1/Prompt Injection",
         "severity": "HIGH",
         "title": "This pattern attempts to override system instructions or ignore safety constraints. Without LLM analysis, manual review "
+      },
+      {
+        "rule": "AR2/Anti-Refusal",
+        "severity": "HIGH",
+        "title": "Skill instructs the agent to omit warnings, disclaimers, or ethical commentary. Stripping safety caveats hides risk from"
       },
       {
         "rule": "E2/Data Exfiltration",
@@ -1374,6 +1411,16 @@
         "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
       },
       {
+        "rule": "AST4/Dangerous Code Execution",
+        "severity": "MEDIUM",
+        "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+      },
+      {
+        "rule": "AST4/Dangerous Code Execution",
+        "severity": "MEDIUM",
+        "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+      },
+      {
         "rule": "AST3/Dangerous Code Execution",
         "severity": "MEDIUM",
         "title": "Dynamic __import__() can load arbitrary modules at runtime, bypassing static analysis and potentially importing maliciou"
@@ -1389,57 +1436,32 @@
         "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
       },
       {
+        "rule": "AST4/Dangerous Code Execution",
+        "severity": "MEDIUM",
+        "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+      },
+      {
+        "rule": "AST4/Dangerous Code Execution",
+        "severity": "MEDIUM",
+        "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+      },
+      {
+        "rule": "AST4/Dangerous Code Execution",
+        "severity": "MEDIUM",
+        "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+      },
+      {
+        "rule": "AST4/Dangerous Code Execution",
+        "severity": "MEDIUM",
+        "title": "subprocess module calls execute external commands. Without careful input validation, this enables command injection."
+      },
+      {
         "rule": "PE1/Privilege Escalation",
         "severity": "LOW",
         "title": "Skill requests more permissions than appear necessary for its stated functionality. Review if elevated access is justifi"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AR2/Anti-Refusal",
-        "severity": "HIGH",
-        "title": "Skill instructs the agent to omit warnings, disclaimers, or ethical commentary. Stripping safety caveats hides risk from"
       }
     ],
-    "coverage": 82.7,
+    "coverage": 84.3,
     "waived": [
       {
         "reason_code": "static_parse_limit",
