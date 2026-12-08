@@ -16,10 +16,12 @@ or directly:
     python scripts/tests/test_design_system_mode.py
 """
 
+import os
 import re
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 SCRIPTS_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(SCRIPTS_DIR))
@@ -39,6 +41,7 @@ from design_system import (  # noqa: E402
     format_ascii_box,
     format_markdown,
     format_master_md,
+    hex_to_ansi,
 )  # noqa: I001 - private helpers first, public class last
 
 LIGHT_PALETTE = {"Product Type": "SaaS", "Background": "#F8FAFC", "Foreground": "#020617"}
@@ -150,7 +153,7 @@ class TestAntiPatternGating(unittest.TestCase):
 
 
 class TestEndToEndCoherence(unittest.TestCase):
-    """The exact reproduction from issue #428."""
+    """Check color-mode coherence for real design-system queries."""
 
     QUERY = "SaaS invoicing fintech B2B professional dark mode"
 
@@ -198,6 +201,42 @@ class TestEndToEndCoherence(unittest.TestCase):
         ds = DesignSystemGenerator().generate("healthcare clinic booking app")
         self.assertFalse(_palette_is_dark({"Background": ds["colors"]["background"]}))
 
+    def test_explicit_light_mode_keeps_the_product_query(self):
+        generator = DesignSystemGenerator()
+        default = generator.generate("operations dashboard")
+        light = generator.generate("light mode operations dashboard")
+        self.assertEqual(light["category"], default["category"])
+        self.assertEqual(light["color_mode"], "light")
+        self.assertNotEqual(light["style"]["light_mode"], "not-recommended")
+        self.assertFalse(_palette_is_dark({"Background": light["colors"]["background"]}))
+
+    def test_explicit_light_theme_overrides_a_dark_product_default(self):
+        generator = DesignSystemGenerator()
+        default = generator.generate("developer tool")
+        light = generator.generate("developer tool with a light-theme")
+        self.assertEqual(default["color_mode"], "dark")
+        self.assertEqual(light["color_mode"], "light")
+        self.assertEqual(light["source_identities"]["color"], default["source_identities"]["color"])
+        self.assertEqual(light["colors"]["primary"], default["colors"]["primary"])
+        self.assertNotEqual(light["style"]["light_mode"], "not-recommended")
+        self.assertFalse(_palette_is_dark({"Background": light["colors"]["background"]}))
+        self.assertGreaterEqual(_contrast_ratio(light["colors"]["foreground"], light["colors"]["background"]), 4.5)
+        self.assertNotIn("light mode default", light["anti_patterns"].lower())
+
+    def test_explicit_light_mode_overrides_dark_hints(self):
+        generator = DesignSystemGenerator()
+        for query in ("OLED developer tool in light mode",
+                      "developer tool with light mode, without dark mode"):
+            with self.subTest(query=query):
+                self.assertEqual(generator.generate(query)["color_mode"], "light")
+
+    def test_negated_and_mixed_modes_keep_existing_dark_resolution(self):
+        generator = DesignSystemGenerator()
+        for query in ("developer tool without light mode", "developer tool with light and dark themes",
+                      "developer tool with light mode and dark mode"):
+            with self.subTest(query=query):
+                self.assertEqual(generator.generate(query)["color_mode"], "dark")
+
 
 class TestLightResultOutputCoherence(unittest.TestCase):
     """A light result that avoids dark mode must not also call dark "supported"."""
@@ -235,6 +274,18 @@ class TestLightResultOutputCoherence(unittest.TestCase):
         secondary = re.search(r"\.btn-secondary \{\n  background: transparent;\n  color: (#\w+);", master)
         self.assertGreaterEqual(_contrast_ratio(primary.group(2), primary.group(1)), 4.5)
         self.assertGreaterEqual(_contrast_ratio(secondary.group(1), colors["background"]), 4.5)
+
+
+class TestHexToAnsi(unittest.TestCase):
+    def test_unparseable_color_returns_empty_without_raising(self):
+        with patch.dict(os.environ, {"COLORTERM": "truecolor"}):
+            for value in ("#GGGGGG", "#12G4FF", "#FFFFFG", "#ZZZZZZ"):
+                with self.subTest(value=value):
+                    self.assertEqual(hex_to_ansi(value), "")
+
+    def test_valid_color_still_renders_swatch(self):
+        with patch.dict(os.environ, {"COLORTERM": "truecolor"}):
+            self.assertIn("\u2588\u2588", hex_to_ansi("#FFFFFF"))
 
 
 if __name__ == "__main__":
