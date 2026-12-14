@@ -25,6 +25,7 @@ import tempfile
 import unicodedata
 from datetime import datetime
 from pathlib import Path
+from typing import Optional
 from core import search, DATA_DIR
 from reasoning_contract import apply_decision_rules, parse_decision_rules
 
@@ -365,15 +366,27 @@ def _style_is_dark_primary(style: dict) -> bool:
     return any(marker in declared for marker in _DARK_PRIMARY_MARKERS)
 
 
+def _is_negated_dark(match) -> bool:
+    return bool(match["negated"]) and not match["light"]
+
+
+def _strip_negated_dark(query: str) -> str:
+    """Drop "without dark mode"-style phrases so they do not read as a dark request."""
+    if not query or not any(_is_negated_dark(match) for match in _THEME_QUERY_RE.finditer(query)):
+        return query
+    return " ".join(_THEME_QUERY_RE.sub(
+        lambda match: " " if _is_negated_dark(match) else match.group(0), query).split())
+
+
 def _query_wants_dark(query: str) -> bool:
     """True when the query explicitly asks for a dark theme."""
-    lowered = (query or "").lower()
+    lowered = (_strip_negated_dark(query) or "").lower()
     # Anchor at a word start so "homeschooled" or "water-cooled" is not "oled".
     return any(re.search(r"(?<!\w)" + re.escape(marker), lowered)
                for marker in _DARK_QUERY_MARKERS)
 
 
-def _light_mode_search_query(query: str) -> str | None:
+def _light_mode_search_query(query: str) -> Optional[str]:
     """Separate an explicit light-only request from the product search terms."""
     query = query or ""
     requests = [match for match in _THEME_QUERY_RE.finditer(query) if not match["negated"]]
@@ -737,7 +750,7 @@ class DesignSystemGenerator:
         density_info = _resolve_dial("density", density)
         light_mode_query = _light_mode_search_query(query)
         explicit_light = light_mode_query is not None
-        search_query = light_mode_query if explicit_light else query
+        search_query = light_mode_query if explicit_light else _strip_negated_dark(query)
 
         # Step 1: First search product to get category
         product_result = search(search_query, "product", 1)

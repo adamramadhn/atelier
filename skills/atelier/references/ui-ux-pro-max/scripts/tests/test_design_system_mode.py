@@ -16,6 +16,7 @@ or directly:
     python scripts/tests/test_design_system_mode.py
 """
 
+import ast
 import os
 import re
 import sys
@@ -29,6 +30,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 from design_system import (  # noqa: E402
     _filter_anti_patterns_for_mode,
     _contrast_ratio,
+    _light_mode_search_query,
     _mode_support_labels,
     _palette_is_dark,
     _query_wants_dark,
@@ -101,6 +103,13 @@ class TestModeResolution(unittest.TestCase):
         self.assertTrue(_query_wants_dark("OLED-friendly gaming app"))
         self.assertTrue(_query_wants_dark("AMOLED black banking dashboard"))
         self.assertTrue(_query_wants_dark("saas with dark themes"))
+
+    def test_negated_dark_request_is_not_a_dark_request(self):
+        self.assertFalse(_query_wants_dark("banking app without dark mode"))
+        self.assertFalse(_query_wants_dark("e-commerce store, avoid dark mode"))
+        self.assertFalse(_query_wants_dark("banking app, no dark theme"))
+        self.assertFalse(_query_wants_dark("crypto app avoid using dark theme"))
+        self.assertTrue(_query_wants_dark("dark mode, not light mode"))
 
     def test_either_signal_resolves_dark(self):
         self.assertEqual(_resolve_color_mode("saas dark mode", DUAL_MODE_STYLE), "dark")
@@ -237,6 +246,17 @@ class TestEndToEndCoherence(unittest.TestCase):
             with self.subTest(query=query):
                 self.assertEqual(generator.generate(query)["color_mode"], "dark")
 
+    def test_negated_dark_mode_keeps_the_light_product_result(self):
+        generator = DesignSystemGenerator()
+        for product, query in (("banking app", "banking app without dark mode"),
+                               ("e-commerce store", "e-commerce store, avoid dark mode")):
+            with self.subTest(query=query):
+                default = generator.generate(product)
+                negated = generator.generate(query)
+                self.assertEqual(negated["category"], default["category"])
+                self.assertEqual(negated["color_mode"], "light")
+                self.assertFalse(_palette_is_dark({"Background": negated["colors"]["background"]}))
+
 
 class TestLightResultOutputCoherence(unittest.TestCase):
     """A light result that avoids dark mode must not also call dark "supported"."""
@@ -286,6 +306,41 @@ class TestHexToAnsi(unittest.TestCase):
     def test_valid_color_still_renders_swatch(self):
         with patch.dict(os.environ, {"COLORTERM": "truecolor"}):
             self.assertIn("\u2588\u2588", hex_to_ansi("#FFFFFF"))
+
+
+class TestPython39Compatibility(unittest.TestCase):
+    """Shipped runtime scripts must import cleanly on Python 3.9 (#639 follow-up)."""
+
+    def test_light_mode_search_query_helper(self):
+        self.assertEqual(_light_mode_search_query("OLED tool light mode"), "OLED tool")
+        self.assertIsNone(_light_mode_search_query("saas dashboard"))
+        self.assertIsNone(_light_mode_search_query("tool with light mode and dark mode"))
+
+    def test_runtime_scripts_avoid_unguarded_pep604_union_annotations(self):
+        for script_path in sorted(SCRIPTS_DIR.glob("*.py")):
+            source = script_path.read_text(encoding="utf-8")
+            if "from __future__ import annotations" in source:
+                continue
+            tree = ast.parse(source, filename=str(script_path))
+            for node in ast.walk(tree):
+                annotations = []
+                if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                    args = node.args.posonlyargs + node.args.args + node.args.kwonlyargs
+                    annotations.extend(arg.annotation for arg in args if arg.annotation)
+                    if node.args.vararg and node.args.vararg.annotation:
+                        annotations.append(node.args.vararg.annotation)
+                    if node.args.kwarg and node.args.kwarg.annotation:
+                        annotations.append(node.args.kwarg.annotation)
+                    if node.returns:
+                        annotations.append(node.returns)
+                elif isinstance(node, ast.AnnAssign):
+                    annotations.append(node.annotation)
+                for annotation in annotations:
+                    for sub in ast.walk(annotation):
+                        if isinstance(sub, ast.BinOp) and isinstance(sub.op, ast.BitOr):
+                            self.fail(
+                                f"{script_path.name}:{sub.lineno} uses PEP 604 `|` annotation without `from __future__ import annotations`"
+                            )
 
 
 if __name__ == "__main__":
