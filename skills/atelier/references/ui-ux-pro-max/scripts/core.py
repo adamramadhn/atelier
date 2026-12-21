@@ -168,7 +168,7 @@ STACK_CURRENT_APPLICABILITY = {
     "html-tailwind": "html-tailwind 4.3",
     "shadcn": "shadcn cli 4",
     "nuxtjs": "nuxtjs 4.5",
-    "nuxt-ui": "nuxt-ui 4.12.0",
+    "nuxt-ui": "nuxt-ui 4.13.3",
     "react-native": "react-native 0.86.x",
     "flutter": "flutter 3.44.x",
     "swiftui": "swiftui current",
@@ -401,6 +401,124 @@ _SYNONYMS = {
     "チャットボット": "ai chatbot automation",
     "ソーシャルメディア": "social media community app",
     "プロジェクト管理": "productivity project task workflow",
+    # Brazilian Portuguese product/UI aliases. Accented and unaccented spellings
+    # are both listed, since many users type without accents. Words that are
+    # also English ("portfolio", "hospital", "delivery") or mean something else
+    # in English ("academia" alone) are left out so English queries and the
+    # English data are never rewritten.
+    "loja virtual": "ecommerce store shopping retail",
+    "loja online": "ecommerce store shopping retail",
+    "comércio eletrônico": "ecommerce store shopping retail",
+    "comercio eletronico": "ecommerce store shopping retail",
+    "painel administrativo": "admin dashboard panel saas",
+    "painel de controle": "dashboard analytics saas",
+    "análise de dados": "analytics dashboard data metric",
+    "analise de dados": "analytics dashboard data metric",
+    "banco de dados": "database",
+    "banco digital": "banking fintech finance",
+    "banco": "banking fintech finance",
+    "finanças pessoais": "personal finance tracker budget expense",
+    "financas pessoais": "personal finance tracker budget expense",
+    "finanças": "finance fintech banking",
+    "financas": "finance fintech banking",
+    "contabilidade": "accounting invoice billing finance",
+    "nota fiscal": "invoice billing receipt",
+    "notas fiscais": "invoice billing receipt",
+    "faturamento": "invoice billing payment",
+    "controle de estoque": "inventory stock management",
+    "estoque": "inventory stock management",
+    "saúde mental": "mental health therapy",
+    "saude mental": "mental health therapy",
+    "saúde": "healthcare health medical app",
+    "saude": "healthcare health medical app",
+    "clínica médica": "medical clinic",
+    "clinica medica": "medical clinic",
+    "clínica veterinária": "veterinary clinic pet",
+    "clinica veterinaria": "veterinary clinic pet",
+    "veterinária": "veterinary clinic pet",
+    "veterinaria": "veterinary clinic pet",
+    "veterinário": "veterinary clinic pet",
+    "veterinario": "veterinary clinic pet",
+    "clínica": "healthcare medical clinic",
+    "clinica": "healthcare medical clinic",
+    "consultório odontológico": "dental practice dentist clinic",
+    "consultorio odontologico": "dental practice dentist clinic",
+    "odontologia": "dental practice dentist clinic",
+    "dentista": "dental practice dentist clinic",
+    "farmácia": "pharmacy drug store",
+    "farmacia": "pharmacy drug store",
+    "drogaria": "pharmacy drug store",
+    "telemedicina": "telemedicine telehealth",
+    "escritório de advocacia": "legal law firm attorney",
+    "escritorio de advocacia": "legal law firm attorney",
+    "advocacia": "legal law firm attorney",
+    "advogado": "legal law firm attorney",
+    "seguradora": "insurance policy",
+    "seguros": "insurance policy",
+    "imobiliária": "real estate property housing",
+    "imobiliaria": "real estate property housing",
+    "imóveis": "real estate property housing",
+    "imoveis": "real estate property housing",
+    "agência de viagens": "travel tourism vacation",
+    "agencia de viagens": "travel tourism vacation",
+    "viagens": "travel tourism vacation",
+    "viagem": "travel tourism vacation",
+    "turismo": "travel tourism vacation",
+    "pousada": "hotel hospitality booking",
+    "hospedagem": "hotel hospitality booking",
+    "restaurante": "restaurant food dining menu",
+    "lanchonete": "restaurant food dining menu",
+    "padaria": "bakery cafe",
+    "confeitaria": "bakery cafe",
+    "entrega de comida": "food delivery order takeout",
+    "academia de ginástica": "fitness gym workout",
+    "academia de ginastica": "fitness gym workout",
+    "salão de beleza": "beauty spa salon wellness",
+    "salao de beleza": "beauty spa salon wellness",
+    "estética": "beauty spa salon wellness",
+    "estetica": "beauty spa salon wellness",
+    "barbearia": "beauty spa salon wellness",
+    "curso online": "online course learning education",
+    "cursos online": "online course learning education",
+    "ensino a distância": "online course learning education",
+    "ensino a distancia": "online course learning education",
+    "educação": "education learning school",
+    "educacao": "education learning school",
+    "escola": "education learning school",
+    "inteligência artificial": "ai artificial intelligence chatbot",
+    "inteligencia artificial": "ai artificial intelligence chatbot",
+    "rede social": "social media community app",
+    "redes sociais": "social media community app",
+    "jogos": "gaming game",
+    "jogo": "gaming game",
+    "portfólio": "portfolio personal showcase creative",
+    "cibersegurança": "cybersecurity security",
+    "ciberseguranca": "cybersecurity security",
+    "segurança da informação": "cybersecurity security",
+    "seguranca da informacao": "cybersecurity security",
+    "gestão de projetos": "productivity project task workflow",
+    "gestao de projetos": "productivity project task workflow",
+    "gerenciamento de projetos": "productivity project task workflow",
+    "base de conhecimento": "knowledge base documentation",
+    "casamento": "wedding event planning",
+    "igreja": "church religious organization",
+    "vagas de emprego": "job board recruitment",
+    "recrutamento": "job board recruitment",
+    "concessionária": "automotive car dealership",
+    "concessionaria": "automotive car dealership",
+    "estúdio de fotografia": "photography studio",
+    "estudio de fotografia": "photography studio",
+    "fotografia": "photography studio",
+    "agendamento": "booking appointment schedule",
+    "organização sem fins lucrativos": "non profit charity",
+    "organizacao sem fins lucrativos": "non profit charity",
+    "ong": "non profit charity",
+    "modo escuro": "dark mode",
+    "tema escuro": "dark mode",
+    "modo claro": "light mode",
+    "tema claro": "light mode",
+    "acessibilidade": "accessibility",
+    "minimalista": "minimalism clean",
 }
 
 # Arabic-scoped diacritics (harakat/tashkeel) and tatweel; no-op on non-Arabic text.
@@ -621,9 +739,6 @@ def _search_csv_detailed(filepath, search_cols, output_cols, query, max_results,
     bm25 = _get_bm25(filepath, search_cols, data, signature, cache_variant)
     search_query, rewrites = _rewrite_query_for_domain(query, routing_domain, bm25)
     ranked = bm25.score(search_query)
-    if ranked_filter is not None:
-        ranked = [(idx, score) for idx, score in ranked
-                  if ranked_filter(data[idx])]
     threshold = threshold or _NO_THRESHOLD
     top_score = ranked[0][1] if ranked else 0.0
     runner_up_score = ranked[1][1] if len(ranked) > 1 else 0.0
@@ -632,6 +747,9 @@ def _search_csv_detailed(filepath, search_cols, output_cols, query, max_results,
                or coverage < threshold["min_coverage"]
                or (threshold["min_margin"] > 0
                    and top_score - runner_up_score < threshold["min_margin"]))
+    if ranked_filter is not None:
+        ranked = [(idx, score) for idx, score in ranked
+                  if ranked_filter(data[idx])]
 
     results = []
     if not abstain:
@@ -871,10 +989,10 @@ def _style_identity(rows, query, allow_contained=True):
     if not candidates:
         return None
     candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
-    best_score = candidates[0][:3]
+    best_score = candidates[0][:2]
     best_rows = {
         candidate[3].get("Style ID", ""): candidate[3]
-        for candidate in candidates if candidate[:3] == best_score
+        for candidate in candidates if candidate[:2] == best_score
     }
     return next(iter(best_rows.values())) if len(best_rows) == 1 else None
 
