@@ -15,13 +15,16 @@ Run with:
     python3 -m unittest discover -s src/ui-ux-pro-max/scripts/tests -v
 """
 
+import json
 import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
 SCRIPTS_DIR = Path(__file__).resolve().parent.parent
 SEARCH = SCRIPTS_DIR / "search.py"
+DESIGN_SYSTEM_QUERY = "platform engineer dashboard"
 
 
 class TestSearchCliOptions(unittest.TestCase):
@@ -97,6 +100,90 @@ class TestSearchCliOptions(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertIn("--stack", proc.stderr)
         self.assertIn("ignored", proc.stderr.lower())
+
+    def test_max_results_with_design_system_emits_ignored_note(self):
+        plain = self.run_search(DESIGN_SYSTEM_QUERY, "--design-system")
+        self.assertEqual(plain.returncode, 0, plain.stderr)
+        self.assertNotIn("ignored", plain.stderr.lower())
+
+        proc = self.run_search(DESIGN_SYSTEM_QUERY, "--design-system", "-n", "5")
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("--max-results", proc.stderr)
+        self.assertIn("ignored", proc.stderr.lower())
+        self.assertEqual(proc.stdout, plain.stdout)
+
+    def test_full_with_design_system_emits_ignored_note(self):
+        plain = self.run_search(DESIGN_SYSTEM_QUERY, "--design-system")
+        self.assertEqual(plain.returncode, 0, plain.stderr)
+
+        proc = self.run_search(DESIGN_SYSTEM_QUERY, "--design-system", "--full")
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("--full", proc.stderr)
+        self.assertIn("ignored", proc.stderr.lower())
+        self.assertEqual(proc.stdout, plain.stdout)
+
+    def test_max_results_still_limits_domain_and_stack_searches(self):
+        cases = (
+            ("dashboard", "--domain", "chart"),
+            ("state management", "--stack", "react"),
+        )
+        for query, mode_flag, mode_val in cases:
+            for limit in (1, 2):
+                with self.subTest(mode=mode_flag, limit=limit):
+                    proc = self.run_search(query, mode_flag, mode_val, "-n", limit, "--json")
+                    self.assertEqual(proc.returncode, 0, proc.stderr)
+                    self.assertEqual(json.loads(proc.stdout)["count"], limit)
+                    self.assertNotIn("ignored", proc.stderr.lower())
+
+    def test_ignored_note_keeps_design_system_json_stdout_valid(self):
+        proc = self.run_search(DESIGN_SYSTEM_QUERY, "--design-system", "--json", "-n", "5")
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        self.assertIn("--max-results", proc.stderr)
+        self.assertIn("design_system", json.loads(proc.stdout))
+
+    def test_page_without_persist_fails_in_design_system_mode(self):
+        cases = (
+            ("--design-system", "--page", "checkout"),
+            ("--design-system", "--preview", "--page", "checkout"),
+        )
+        for flags in cases:
+            with self.subTest(flags=flags):
+                proc = self.run_search(DESIGN_SYSTEM_QUERY, *flags)
+                self.assertEqual(proc.returncode, 2)
+                self.assertIn("--page", proc.stderr)
+                self.assertIn("--persist", proc.stderr)
+
+    def test_output_dir_and_force_without_persist_or_preview_fail(self):
+        cases = (
+            (["--output-dir"], ["--output-dir", "/tmp"]),
+            (["--force"], ["--force"]),
+            (["--output-dir", "--force"], ["--output-dir", "/tmp", "--force"]),
+        )
+        for expected_flags, extra_args in cases:
+            with self.subTest(extra_args=extra_args):
+                proc = self.run_search(DESIGN_SYSTEM_QUERY, "--design-system", *extra_args)
+                self.assertEqual(proc.returncode, 2)
+                for flag in expected_flags:
+                    self.assertIn(flag, proc.stderr)
+                self.assertIn("--persist", proc.stderr)
+                self.assertIn("--preview", proc.stderr)
+
+    def test_persist_and_preview_flags_succeed_with_file_write_options(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            persist_proc = self.run_search(
+                DESIGN_SYSTEM_QUERY, "--design-system", "--persist",
+                "-p", "Demo App", "--page", "checkout", "--output-dir", tmp, "--force",
+            )
+            self.assertEqual(persist_proc.returncode, 0, persist_proc.stderr)
+            self.assertTrue((Path(tmp) / "design-system" / "demo-app" / "MASTER.md").exists())
+            self.assertTrue((Path(tmp) / "design-system" / "demo-app" / "pages" / "checkout.md").exists())
+
+            preview_proc = self.run_search(
+                DESIGN_SYSTEM_QUERY, "--design-system", "--preview",
+                "-p", "Demo App", "--output-dir", tmp, "--force",
+            )
+            self.assertEqual(preview_proc.returncode, 0, preview_proc.stderr)
+            self.assertTrue((Path(tmp) / "preview.html").exists())
 
 
 if __name__ == "__main__":

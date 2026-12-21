@@ -16,6 +16,7 @@ Usage:
 """
 
 import csv
+import hashlib
 import json
 import os
 import re
@@ -25,6 +26,7 @@ import tempfile
 import unicodedata
 from datetime import datetime
 from pathlib import Path
+from typing import Optional
 from core import search, DATA_DIR
 from reasoning_contract import apply_decision_rules, parse_decision_rules
 
@@ -93,9 +95,11 @@ def _chinese_script(lang: str):
 
 def resolve_preview_locale(text: str, lang: str = None, direction: str = None) -> tuple:
     """Resolve preview language and direction; only letters count for inference."""
-    if lang:
-        default_direction = "rtl" if lang.split("-")[0].lower() in _RTL_LANGUAGES else "ltr"
-        return lang, direction or default_direction
+    normalized_lang = str(lang).strip().replace("_", "-") if lang is not None else ""
+    if normalized_lang:
+        primary_subtag = normalized_lang.split("-")[0].lower()
+        default_direction = "rtl" if primary_subtag in _RTL_LANGUAGES else "ltr"
+        return normalized_lang, direction or default_direction
 
     for character in text:
         if not character.isalpha() or unicodedata.bidirectional(character) not in {"R", "AL"}:
@@ -365,15 +369,27 @@ def _style_is_dark_primary(style: dict) -> bool:
     return any(marker in declared for marker in _DARK_PRIMARY_MARKERS)
 
 
+def _is_negated_dark(match) -> bool:
+    return bool(match["negated"]) and not match["light"]
+
+
+def _strip_negated_dark(query: str) -> str:
+    """Drop "without dark mode"-style phrases so they do not read as a dark request."""
+    if not query or not any(_is_negated_dark(match) for match in _THEME_QUERY_RE.finditer(query)):
+        return query
+    return " ".join(_THEME_QUERY_RE.sub(
+        lambda match: " " if _is_negated_dark(match) else match.group(0), query).split())
+
+
 def _query_wants_dark(query: str) -> bool:
     """True when the query explicitly asks for a dark theme."""
-    lowered = (query or "").lower()
+    lowered = (_strip_negated_dark(query) or "").lower()
     # Anchor at a word start so "homeschooled" or "water-cooled" is not "oled".
     return any(re.search(r"(?<!\w)" + re.escape(marker), lowered)
                for marker in _DARK_QUERY_MARKERS)
 
 
-def _light_mode_search_query(query: str) -> str | None:
+def _light_mode_search_query(query: str) -> Optional[str]:
     """Separate an explicit light-only request from the product search terms."""
     query = query or ""
     requests = [match for match in _THEME_QUERY_RE.finditer(query) if not match["negated"]]
@@ -737,7 +753,7 @@ class DesignSystemGenerator:
         density_info = _resolve_dial("density", density)
         light_mode_query = _light_mode_search_query(query)
         explicit_light = light_mode_query is not None
-        search_query = light_mode_query if explicit_light else query
+        search_query = light_mode_query if explicit_light else _strip_negated_dark(query)
 
         # Step 1: First search product to get category
         product_result = search(search_query, "product", 1)
@@ -802,7 +818,7 @@ class DesignSystemGenerator:
         best_typography = typography_results[0] if typography_results else {}
 
         preview_lang, preview_direction = resolve_preview_locale(query, lang=lang)
-        if not lang and not ui_direction and preview_lang == "en" and project_name:
+        if not (lang and str(lang).strip()) and not ui_direction and preview_lang == "en" and project_name:
             preview_lang, preview_direction = resolve_preview_locale(project_name)
         # A Chinese UI needs CJK fonts; the mood-ranked Latin pairing cannot render it.
         chinese_script = _chinese_script(preview_lang)
@@ -1536,14 +1552,25 @@ def generate_design_system(query: str, project_name: str = None, output_format: 
 
 
 # ============ PERSISTENCE FUNCTIONS ============
+# Keeps persisted names far below the 255-byte file name limit and Windows'
+# 260-character path limit, even with ".md" and the temp-file affixes added.
+MAX_SLUG_LENGTH = 80
+
+
 def safe_slug(name, fallback: str = "default") -> str:
     """Slugify a name into a single safe path segment.
 
     Only [a-z0-9_-] survives; every other character (including '/', '\\' and
     '.') collapses into '-'. This makes path traversal via project/page names
     (e.g. "../../etc") impossible — the slug can never leave its parent dir.
+
+    Slugs longer than MAX_SLUG_LENGTH are cut and end with a short hash of
+    the full slug, so long names still map to distinct, writable paths.
     """
     slug = re.sub(r'[^a-z0-9_-]+', '-', str(name).lower()).strip('-')
+    if len(slug) > MAX_SLUG_LENGTH:
+        digest = hashlib.sha1(slug.encode("utf-8")).hexdigest()[:8]
+        slug = f"{slug[:MAX_SLUG_LENGTH - 9].rstrip('-')}-{digest}"
     return slug or fallback
 
 

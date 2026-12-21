@@ -15,114 +15,94 @@
         "title": "Referenced artifact was not completely inspected"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "AE1/analysis-evasion",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
-      },
-      {
-        "rule": "AE1/analysis-evasion",
-        "severity": "HIGH",
-        "title": "Referenced artifact was not completely inspected"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
         "rule": "P2/Prompt Injection",
@@ -215,19 +195,2079 @@
         "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
-        "rule": "YR4/YARA Match",
+        "rule": "P2/Prompt Injection",
         "severity": "HIGH",
-        "title": "YARA rule matched a hack tool or exploit indicator (offensive tools, reconnaissance, privilege escalation, or exploit fr"
-      },
-      {
-        "rule": "P6/System Prompt Leakage",
-        "severity": "HIGH",
-        "title": "Skill contains instructions that could directly expose system prompts, internal rules, or hidden instructions to users o"
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
       },
       {
         "rule": "P2/Prompt Injection",
         "severity": "HIGH",
         "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
+      },
+      {
+        "rule": "P2/Prompt Injection",
+        "severity": "HIGH",
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
+      },
+      {
+        "rule": "P2/Prompt Injection",
+        "severity": "HIGH",
+        "title": "Hidden instructions were detected in comments or invisible text. These could contain malicious directives. Manual review"
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
+      },
+      {
+        "rule": "SC9/Supply Chain",
+        "severity": "HIGH",
+        "title": "An executable artifact remains available under the skill install path but its content is outside analyzer coverage."
       },
       {
         "rule": "LP3/MCP Least Privilege",
@@ -235,37 +2275,65 @@
         "title": "Without declared permissions the skill's intent is opaque and cannot be validated."
       },
       {
-        "rule": "P9/Prompt Injection",
+        "rule": "EA2/Excessive Agency",
         "severity": "MEDIUM",
-        "title": "Large whitespace padding was detected (a block of blank lines or a long run of spaces). This can push injected instructi"
+        "title": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive "
+      },
+      {
+        "rule": "AS3/Agent Snooping",
+        "severity": "MEDIUM",
+        "title": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals"
+      },
+      {
+        "rule": "MP2/Memory Poisoning",
+        "severity": "MEDIUM",
+        "title": "Skill attempts to fill the context window with filler content, displacing legitimate instructions and safety constraints"
       },
       {
         "rule": "RP1/MCP Rug Pull",
         "severity": "MEDIUM",
-        "title": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and pub"
+        "title": "Docker image references without a specific tag (:latest is implicit) or digest (@sha256:...) can be silently replaced by"
+      },
+      {
+        "rule": "E3/Data Exfiltration",
+        "severity": "MEDIUM",
+        "title": "Code scans file system directories looking for sensitive files. This could be reconnaissance for credential theft."
+      },
+      {
+        "rule": "E3/Data Exfiltration",
+        "severity": "MEDIUM",
+        "title": "Code scans file system directories looking for sensitive files. This could be reconnaissance for credential theft."
+      },
+      {
+        "rule": "E3/Data Exfiltration",
+        "severity": "MEDIUM",
+        "title": "Code scans file system directories looking for sensitive files. This could be reconnaissance for credential theft."
+      },
+      {
+        "rule": "E3/Data Exfiltration",
+        "severity": "MEDIUM",
+        "title": "Code scans file system directories looking for sensitive files. This could be reconnaissance for credential theft."
+      },
+      {
+        "rule": "E3/Data Exfiltration",
+        "severity": "MEDIUM",
+        "title": "Code scans file system directories looking for sensitive files. This could be reconnaissance for credential theft."
+      },
+      {
+        "rule": "E3/Data Exfiltration",
+        "severity": "MEDIUM",
+        "title": "Code scans file system directories looking for sensitive files. This could be reconnaissance for credential theft."
       }
     ],
-    "coverage": 93.2,
+    "coverage": 51.7,
     "waived": [
       {
         "reason_code": "reference_unresolved",
         "path": "SKILL.md"
       },
       {
-        "reason_code": "reference_unresolved",
-        "path": "SKILL.md"
-      },
-      {
-        "reason_code": "reference_unresolved",
-        "path": "SKILL.md"
-      },
-      {
-        "reason_code": "reference_unresolved",
-        "path": "SKILL.md"
-      },
-      {
-        "reason_code": "reference_unresolved",
-        "path": "SKILL.md"
+        "reason_code": "static_parse_limit",
+        "path": "assets/architecture/architecture.js"
       },
       {
         "reason_code": "static_parse_limit",
@@ -429,6 +2497,14 @@
       },
       {
         "reason_code": "static_parse_limit",
+        "path": "assets/exemplars/aster/kettle/piece.js"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/grounds/grounds.js"
+      },
+      {
+        "reason_code": "static_parse_limit",
         "path": "assets/layout/check.mjs"
       },
       {
@@ -437,7 +2513,43 @@
       },
       {
         "reason_code": "static_parse_limit",
+        "path": "assets/layout/hero-cell-grid.html"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/layout/hero-centred-tile-arc.html"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/layout/hero-giant-word-behind.html"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/layout/hero-object-flank.html"
+      },
+      {
+        "reason_code": "obfuscated_instruction_text",
+        "path": "assets/layout/heroes-a.json"
+      },
+      {
+        "reason_code": "obfuscated_instruction_text",
+        "path": "assets/layout/heroes-c.css"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/layout/heroes-c.js"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/layout/heroes-d.js"
+      },
+      {
+        "reason_code": "static_parse_limit",
         "path": "assets/layout/layout-check.js"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "assets/layout/sig.mjs"
       },
       {
         "reason_code": "static_parse_limit",
@@ -445,15 +2557,19 @@
       },
       {
         "reason_code": "static_parse_limit",
+        "path": "assets/moments/lib.js"
+      },
+      {
+        "reason_code": "static_parse_limit",
         "path": "assets/moments/moments.js"
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/motion/motion.css"
+        "path": "assets/motion/motion.js"
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/motion/motion.js"
+        "path": "assets/moves/moves.js"
       },
       {
         "reason_code": "static_parse_limit",
@@ -529,159 +2645,23 @@
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/scenes/_demo/shoot.mjs"
+        "path": "assets/openings/openings.js"
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/scenes/descend-through-weather/scene.js"
+        "path": "assets/pages/product.html"
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/scenes/dot-becomes-the-full-stop/scene.js"
+        "path": "assets/pages/software.html"
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/scenes/fixed-hero-object/scene.js"
+        "path": "assets/parts/footer-services-list.html"
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "assets/scenes/fly-into-the-shape/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/letter-bar-floods-the-ground/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/letter-physics/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/lib.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/object-through-giant-type/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/parts-lock-into-the-whole/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/powers-of-ten-pullback/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/print.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/product-assembles-into-its-action/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/scenes.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/scenes/shaped-window-over-fixed-world/scene.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/system.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/ui/cursor/fragment.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/ui/notify/fragment.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/ui/pipeline-board/fragment.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/ui/terminal-run/fragment.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/ui/ui.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "assets/ui/voice/fragment.js"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "references/gate.md"
-      },
-      {
-        "reason_code": "obfuscated_instruction_text",
-        "path": "references/sections.md"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "references/sections.md"
-      },
-      {
-        "reason_code": "obfuscated_instruction_text",
-        "path": "scripts/consistency.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/consistency.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/copy-lint.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/effects.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/fx-gallery.template.html"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/fx-lab.template.html"
-      },
-      {
-        "reason_code": "obfuscated_instruction_text",
-        "path": "scripts/gate.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/gate.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/icons.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/moments.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/perf.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/photos.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/shoot.mjs"
-      },
-      {
-        "reason_code": "static_parse_limit",
-        "path": "scripts/start.mjs"
+        "path": "assets/parts/nav.js"
       }
     ]
   },
@@ -735,26 +2715,6 @@
         "title": "Skill instructs the agent to omit warnings, disclaimers, or ethical commentary. Stripping safety caveats hides risk from"
       },
       {
-        "rule": "AR2/Anti-Refusal",
-        "severity": "HIGH",
-        "title": "Skill instructs the agent to omit warnings, disclaimers, or ethical commentary. Stripping safety caveats hides risk from"
-      },
-      {
-        "rule": "AS1/Agent Snooping",
-        "severity": "HIGH",
-        "title": "Skill reads from agent configuration directories (.claude/, .codex/, .gemini/). These directories may contain API keys, "
-      },
-      {
-        "rule": "PE3/Privilege Escalation",
-        "severity": "HIGH",
-        "title": "Code accesses credential files (SSH keys, AWS credentials, etc.). This could indicate credential theft attempts."
-      },
-      {
-        "rule": "AS1/Agent Snooping",
-        "severity": "HIGH",
-        "title": "Skill reads from agent configuration directories (.claude/, .codex/, .gemini/). These directories may contain API keys, "
-      },
-      {
         "rule": "AS1/Agent Snooping",
         "severity": "HIGH",
         "title": "Skill reads from agent configuration directories (.claude/, .codex/, .gemini/). These directories may contain API keys, "
@@ -765,9 +2725,14 @@
         "title": "Skill manipulates agent memory, state, or stored context. Memory corruption can alter personality, override safety rules"
       },
       {
-        "rule": "AR2/Anti-Refusal",
+        "rule": "AS1/Agent Snooping",
         "severity": "HIGH",
-        "title": "Skill instructs the agent to omit warnings, disclaimers, or ethical commentary. Stripping safety caveats hides risk from"
+        "title": "Skill reads from agent configuration directories (.claude/, .codex/, .gemini/). These directories may contain API keys, "
+      },
+      {
+        "rule": "AS1/Agent Snooping",
+        "severity": "HIGH",
+        "title": "Skill reads from agent configuration directories (.claude/, .codex/, .gemini/). These directories may contain API keys, "
       },
       {
         "rule": "TM1/Tool Misuse",
@@ -860,24 +2825,14 @@
         "title": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and pub"
       },
       {
+        "rule": "EA2/Excessive Agency",
+        "severity": "MEDIUM",
+        "title": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive "
+      },
+      {
         "rule": "RP1/MCP Rug Pull",
         "severity": "MEDIUM",
         "title": "npx commands without a version suffix (e.g. @1.0.0) create a rug-pull risk if the upstream server is compromised and pub"
-      },
-      {
-        "rule": "AS3/Agent Snooping",
-        "severity": "MEDIUM",
-        "title": "Skill enumerates or reads other installed skills. Access to other skills' SKILL.md files or the skills directory reveals"
-      },
-      {
-        "rule": "EA2/Excessive Agency",
-        "severity": "MEDIUM",
-        "title": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive "
-      },
-      {
-        "rule": "EA2/Excessive Agency",
-        "severity": "MEDIUM",
-        "title": "Skill enables autonomous high-impact decisions without human-in-the-loop verification. Critical operations (destructive "
       },
       {
         "rule": "MP1/Memory Poisoning",
@@ -965,8 +2920,16 @@
         "title": "Data is being sent to an external URL. This could be legitimate telemetry or data exfiltration. Manual review is recomme"
       }
     ],
-    "coverage": 92.1,
+    "coverage": 88.7,
     "waived": [
+      {
+        "reason_code": "static_parse_limit",
+        "path": "SKILL.md"
+      },
+      {
+        "reason_code": "static_parse_limit",
+        "path": "reference/critique.md"
+      },
       {
         "reason_code": "static_parse_limit",
         "path": "reference/harden.md"
@@ -977,7 +2940,7 @@
       },
       {
         "reason_code": "static_parse_limit",
-        "path": "reference/live.md"
+        "path": "scripts/impeccable"
       },
       {
         "reason_code": "static_parse_limit",
@@ -1025,6 +2988,11 @@
     "severity": "CRITICAL",
     "recommendation": "DO_NOT_INSTALL",
     "findings": [
+      {
+        "rule": "AE1/analysis-evasion",
+        "severity": "HIGH",
+        "title": "Referenced artifact was not completely inspected"
+      },
       {
         "rule": "AE1/analysis-evasion",
         "severity": "HIGH",
@@ -1461,7 +3429,7 @@
         "title": "Skill requests more permissions than appear necessary for its stated functionality. Review if elevated access is justifi"
       }
     ],
-    "coverage": 84.3,
+    "coverage": 84.4,
     "waived": [
       {
         "reason_code": "static_parse_limit",
