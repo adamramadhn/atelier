@@ -6,9 +6,9 @@ every vendored folder to its source.
 
 | Module (`skills/atelier/references/…`) | Upstream | Vendored at | License |
 |---|---|---|---|
-| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (`skills/taste-skill`) | commit `952435f`, 2026-11-30 | MIT |
-| `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (`.claude/skills/impeccable`) | commit `d94baf8`, 2026-12-07 | Apache-2.0 |
-| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (`.claude/skills/ui-ux-pro-max`) | commit `10228aa`, 2026-12-07 | MIT |
+| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (`skills/taste-skill`) | commit `bada7b7`, 2026-12-21 | MIT |
+| `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (`.claude/skills/impeccable`) | commit `509ebf4`, 2026-12-21 | Apache-2.0 |
+| `ui-ux-pro-max` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (`.claude/skills/ui-ux-pro-max`) | commit `b8226e2`, 2026-12-21 | MIT |
 | `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) (`skills/frontend-design`) | commit `c82f95b`, 2026-12-04 | Apache-2.0 (verbatim `LICENSE.txt` inside the folder) |
 | `no-ai-slop` | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) (`skills/no-ai-slop`) | commit `000650b`, 2026-09-01 | MIT |
 | `motion-design` | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) (`skills/motion-design`) | commit `d77a9fc`, 2026-11-23 | MIT |
